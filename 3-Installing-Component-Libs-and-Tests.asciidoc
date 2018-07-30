@@ -1,0 +1,66 @@
+## Create the PSoC_5LP directory
+
+....
+$: mkdir -p ~/projects/P5LP
+$: cd projects/P5LP
+....
+
+## Use Google repo to fetch and install the Component Libraries and Test Projects
+
+* repo init initialises the local git files
+
+....
+$: repo init -u https://github.com/noeldiviney/P5LP_Development_repo
+....
+
+* repo sync does the actual fetch of all the files
+
+....
+$: repo sync
+....
+
+* once this has completed you should have PSoC_5LP Component Libraries in place
+
+
+image::images/ComponentLibs.gif[Component Libs]
+
+## Configure PSoC Creator to add the CDC Component libraries
+
+* Launch PSoC Creator
+* select "Tools->Options"
+* Setup the "Options"  dialog as per the following image
+
+image::images/OptionsDialog.gif[Options Dialog]
+
+* Ensure that "Projects Location" shows ~\projects\P5LP\ComponentsTest"
+* Now select "Project Management->Default Dependencies"
+* Navigate to "~\projects\P5LP\ComponentsDev"
+* Use the "New Entry" button to find and "open" each Library's .cyprj file
+
+## When finished the "Project Management->Default Dependencies" dialog should look like the following
+
+image::images/DefaultDependencies.gif[Default Dependencies]
+
+* When finished press "Ok" to close the dialog
+
+## Initialise the Component Libraries in PSoC Creator
+
+* To do this one has to first creat a new project
+* Launch PSoC Creator if not already launched
+* File->New->Project
+* Select Target device. PSoC 5LP, CY8C5888LTQ-LP097 and "Next" btn
+* Select Empty schematic and "Next" btn
+* Enter Workspace name = "CheckLibs"
+* Ensure that Location is your "cygwin home"\projects\P5LP\ComponentsTest" per above
+* Enter Project name = "CheckLibs" and "Finish" btn
+* When Project is created select the "CDC" tab on the right (Component Catalog)
+
+## The "Component Catalog" tree should look like
+
+image::images/CDC_Catalog.gif[Component Catalog]
+
+## To Edit or Create new Components and/or Test Projects
+https://github.com/noeldiviney/P5LP_Development_repo/wiki/4-Editing-Component-Libraries-and-Test-Projects[see next Page]
+
+
+## We are now "Good To Go"
