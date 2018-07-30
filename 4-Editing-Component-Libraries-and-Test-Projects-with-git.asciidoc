@@ -1,4 +1,4 @@
-## Editing the Components in ~projects/P5LP/ComponentsDev
+## Editing the Components in ~projects/tndP5LP/Library
 * Use "repo sync" to bring things up to date
 * cd to the desired Library
 * Issue a "git status"
@@ -21,12 +21,12 @@ $ git commit -a
 ....
 $ git push
 fatal: remote error:
-  You can't push to git://github.com/noeldiviney/ND_P5LP_Component_lib.git
-  Use https://github.com/noeldiviney/ND_P5LP_Component_lib.git
+  You can't push to git://github.com/tndP5LP/tndComponent_lib.git
+  Use https://github.com/tndP5LP/tndComponent_lib.git
 ....
 * To overcome this error one needs to add the URL above to "push"
 ....
-$ git push https://github.com/noeldiviney/ND_P5LP_Component_lib.git
+$ git push https://github.com/tndP5LP/tndComponent_lib.git
 Username for 'https://github.com':
 ....
-* Finish off by issuing a "repo sync" from the ~/projects/P5LP directory
+* Finish off by issuing a "repo sync" from the ~/projects/tndP5LP directory
