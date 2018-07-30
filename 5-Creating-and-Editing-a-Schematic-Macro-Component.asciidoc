@@ -1,13 +1,13 @@
 ## Creating and Editing a Schematic Macro Component
 
-* Issue a "repo sync" from ~/projects/P5LP directory
+* Issue a "repo sync" from ~/projects/tndP5LP directory
 * Navigate to the Schematic Macro Libray
 ....
 $ git checkout master
  Switched to branch 'master'
- Your branch is up to date with 'ND_P5LP_Sch_Macro_lib/master'.
+ Your branch is up to date with 'tndSch_Macro_lib/master'.
 ....
-* Launch PSoC Creator and open "ND_P5LP_Sch_Macro_lib"
+* Launch PSoC Creator and open "tndSch_Macro_lib"
 * In the Project Explorer window right click on the "Project"
 * Select "Add Component item"
 * In the "Add Component item" dialog select "Add blank schematic" and enter Component Name
@@ -24,6 +24,6 @@ $ git checkout master
 git status
 ....
 * Issue git push and follow the prompt to push the changes to Github
-* Issue a "repo sync" fetch the changed libraries
+* Issue a "repo sync" to fetch the changed libraries
 
 ## All done Back to PSoC Creator to check the Component Catalog to confirm
